@@ -1,4 +1,4 @@
-# Yak Monitoring Collar Firmware
+# Yak Monitoring Collar Code
 
 The STM32 collects sensor and GPS data and transmits each report over USART3. The STC8H3K64S4 switches power to the STM32 board and reads the battery level from the LN60A.
 
