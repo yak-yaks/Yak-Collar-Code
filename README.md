@@ -51,4 +51,4 @@ The wake-up interval is the power-on time plus the power-off time. For one wake-
 | USART2 | 9600 | STC8H communication |
 | USART3 | 115200 | Report output |
 
-Report fields include `Temp` (°C), `Humi` (% RH), `jing` (longitude), `wei` (latitude), `step` (pulse count), `battery` (level 0–4), and `heat` (heart-rate output in bpm). Coordinates use the GPS degrees-and-minutes format. The `hear` field repeats the latitude.
+Report fields include `Temp` (°C),  `jing` (longitude), `wei` (latitude), `step` (pulse count), `battery` (level 0–4), and `heat` (heart-rate output in bpm). Coordinates use the GPS degrees-and-minutes format. The `hear` field repeats the latitude.
